@@ -7,7 +7,7 @@
 **Un navegador ligero para Windows, con pestañas verticales y bloqueador de anuncios.**
 
 [![Última versión](https://img.shields.io/github/v/release/Quantumpulse477/brisa-releases?label=versi%C3%B3n&color=2F8F78)](../../releases/latest)
-[![Descargas](https://img.shields.io/github/downloads/Quantumpulse477/brisa-releases/v0.16.2/Brisa-instalador-0.16.2.exe?label=descargas&color=2F8F78)](../../releases/latest)
+[![Descargas](https://img.shields.io/github/downloads/Quantumpulse477/brisa-releases/v0.16.3/Brisa-instalador-0.16.3.exe?label=descargas&color=2F8F78)](../../releases/latest)
 ![Windows 10 y 11](https://img.shields.io/badge/Windows-10%20%C2%B7%2011-2F8F78)
 
 ### [⬇ Descargar Brisa](../../releases/latest)
